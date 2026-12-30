@@ -28,26 +28,6 @@ IVQRNN is a PyTorch implementation of Instrumental Variable Quantile Regression 
 * **`IVQRNN_sgd.py`**: An alternative version using SGD with momentum for large-scale data.
 * **`IVQRNN_lin.py`**: Baseline linear IVQR implementation for comparative analysis.
 
-## Usage
-
-### 1. Grid Search 
-
-Run the grid search implementation for precise estimation on smaller datasets:
-
-```bash
-python IVQRNN_grid.py
-
-```
-
-### 2. SGD Optimization 
-
-Run the SGD implementation for high-dimensional or large-scale data applications:
-
-```bash
-python IVQRNN_sgd.py
-
-```
-
 ## Theoretical Foundation
 
 This implementation leverages the method of sieves to approximate unknown nuisance functions. It maintains consistency and asymptotic normality for the treatment effect parameter. 
